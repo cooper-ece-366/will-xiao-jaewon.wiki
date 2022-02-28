@@ -20,11 +20,10 @@
 ## System Requirements
 * (SR-1) The user will use the app via a PC or mobile browser
 * (SR-2) The rating of a business will be cumulative 
-* (SR-3) Application will support document based information on stock prices, bond prices, etc 
-* (SR-4) COVID prevention measurements, peak hours and population data will be obtained through automated API calls
-* (SR-5) Have algorithm to determine peak hours of businesses based on cumulative population data as well as recommendations to specific users
-* (SR-6) Database service (mySQL, postgreSQL, CSV etc.)
-* (SR-7) Database backup
+* (SR-3) COVID prevention measurements, peak hours and population data will be obtained through automated API calls
+* (SR-4) Have algorithm to determine peak hours of businesses based on cumulative population data as well as recommendations to specific users
+* (SR-5) Database service (mySQL, postgreSQL, CSV etc.)
+* (SR-6) Database backup
 
 
 
