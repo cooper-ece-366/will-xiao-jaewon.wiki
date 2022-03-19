@@ -74,4 +74,6 @@
 * (US-2): From UC-1, configure domain name into the cloud provider of choice <br>
 * (US-3): From FR-8, implement algorithms for sorting by categories and recommending by general ratings. <br>
 * (US-4): From FR-8, build a filtering tool for searching by category or keyword. <br>
-
+* (US-5): From UC-1, build a functional login page. <br>
+* (US-6): From UC-1, build a functional database for login credentials and stores. <br>
+* (US-7): From UC-2, incorporate a map and relevant information to improve user experience. <br>
