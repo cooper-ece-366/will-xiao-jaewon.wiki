@@ -77,3 +77,4 @@
 * (US-5): From UC-1, build a functional login page. <br>
 * (US-6): From UC-1, build a functional database for login credentials and stores. <br>
 * (US-7): From UC-2, incorporate a map and relevant information to improve user experience. <br>
+* (US-8): From UC-10, develop a search filter for stores. <br>
