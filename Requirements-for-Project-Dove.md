@@ -41,7 +41,7 @@
 * (FR-1) Requirement: From UR-1 and UR-2, the user will need to create accounts based on their roles. <br>
 ** (FR-1-A) Assumption(s): The registration verification process only applies to standard emails. <br>
 * (FR-2) Requirement: From UR-4, the user will scan QR codes at participating businesses upon entry and departure. <br>
-* (FR-3) Requirement: From UR-5. Need the list of attributes of the businesses the user is interested in. <br>
+* (FR-3) Requirement: From UR-5. need the list of attributes of the businesses the user is interested in. <br>
 * (FR-4) Requirement: From UR-4, cumulative rating will be appended to at the end of each day at midnight based on the date’s data. <br>
 * (FR-5) Requirement: Based on FR-4, implement an algorithm that calculates the overall rating given relevant information. <br>
 ** (FR-5-A) Assumption(s): The business information is available for searching and ranking for recommendations. <br> 
@@ -51,7 +51,7 @@
 * (FR-8) Requirement: From UR-10, the user will be able to complete keyword queries to sort and categorize available businesses, ranked by category and recommendation. <br>
 * (FR-9) Requirement: From UR-11, the user can access a settings menu to edit the app's display characteristics. <br>
 * (FR-10) Requirement: From UR-12, the application will support registration of different types of accounts from the same email if needed. <br>
-* (FR-11) Requirement: From UR-6, a list of requirements on COVID prevention measures will be made available to the business owners. <br>
+* (FR-11) Requirement: From UR-6, a list of requirements on COVID prevention measures will be made available to the everyone. <br>
 * (FR-12) Requirement: From UR-9, information available to the customers will also be made available to other business owners. <br>
 * (FR-13) Requirement: From UR-8, the comments and reviews provided by customers will be displayed after verification and corroboration by other customers
 
@@ -73,7 +73,7 @@
 * (US-1): From UC-1, purchase the domain name <br>
 * (US-2): From UC-1, configure domain name into the cloud provider of choice <br>
 * (US-3): From FR-8, implement algorithms for sorting by categories and recommending by general ratings. <br>
-* (US-4): From FR-8, build a filtering tool for searching by category or keyword. <br>
+* (US-4): From FR-9 and FR-11, build a more friendly front end greeting page. <br>
 * (US-5): From UC-1, build a functional login page. <br>
 * (US-6): From UC-1, build a functional database for login credentials and stores. <br>
 * (US-7): From UC-2, incorporate a map and relevant information to improve user experience. <br>
