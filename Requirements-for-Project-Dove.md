@@ -60,24 +60,24 @@
 # Non-Functional Requirements
 
 # Use Cases
-* (UC-1): From FR-1, the user will go to the address https://TBA.com, choose sign-up to create their account and register. <br>
+* (UC-1): From FR-1, the user will go to the address https://TBA.com, choose sign-up to create their account, and register. <br>
 ** Assumption(s): The domain name is selected, owned, and configured for this app's use. <br>
 * (UC-2): From FR-2, the user’s location data will be collected. <br>
 * (UC-3) The user can maneuver through the list of recommended businesses in a category. <br> 
 * (UC-4) From FR-4, the user can get the recommendations of businesses similar to what they own/visit regularly, which can be helpful for exploring other possibilities. <br>
-* (UC-5) From FR-6, the store owners . <br>
+* (UC-5) From FR-6, the store owners. <br>
 * (UC-6) The user can sign-in/sign-up for their account on major browsers using their Google account. <br>
 * (UC-7) From FR-16 The users of any role can email TBD@gmail.com to inquire with any questions and concerns
 
 # User Stories <AGILE BACKLOG> <br>
-* (US-1): From UC-1, purchase the domain name <br>
-* (US-2): From UC-1, configure domain name into the cloud provider of choice <br>
+* (US-1): UI design: Add a header and search bar. <br>
+* (US-2): From FR-9, build a more friendly front end greeting page. <br>
 * (US-3): From FR-8, implement algorithms for sorting by categories and recommending by general ratings. <br>
-* (US-4): From FR-9 and FR-11, build a more friendly front end greeting page. <br>
+* (US-4): Build a more user-friendly front-end and connect it to the server. <br>
 * (US-5): From UC-1, build a functional login page. <br>
 * (US-6): From UC-1, build a functional database for login credentials and stores. <br>
 * (US-7): From UC-2, incorporate a map and relevant information to improve user experience. <br>
 * (US-8): From UC-10, develop a search filter for stores. <br>
 * (US-9): Separate the single-page application into multiple tabs. <br>
 * (US-10): Introduce a map API to obtain the address of the stores. <br>
-* (US-11): Use a raspberry pi to collect mock population density data via Bluetooth. <br>
+* (US-11): Obtain the. <br>
