@@ -79,5 +79,5 @@
 * (US-7): From UC-2, incorporate a map and relevant information to improve user experience. <br>
 * (US-8): From UC-10, develop a search filter for stores. <br>
 * (US-9): Separate the single-page application into multiple tabs. <br>
-* (US-10): Introduce a map API to obtain the address of the stores. <br>
+* (US-10): Introduce a map API to obtain the address and density of the stores. <br>
 * (US-11): Implement various search functions. <br>
