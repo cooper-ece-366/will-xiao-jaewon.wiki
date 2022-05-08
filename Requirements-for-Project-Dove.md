@@ -81,3 +81,4 @@
 * (US-9): Separate the single-page application into multiple tabs. <br>
 * (US-10): Introduce a map API to obtain the address and density of the stores. <br>
 * (US-11): Implement various search functions. <br>
+* (US-12): Provide additional CRUD functionality to stores on multiple tabs. <br>
