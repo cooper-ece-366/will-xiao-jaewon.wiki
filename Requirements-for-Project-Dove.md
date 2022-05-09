@@ -8,20 +8,20 @@
 
 
 * (UR-1) Web App for any customers who would like to keep track of local businesses information around them. 
-* (UR-2) Web App for any small local business owners who would like to advocate for their businesses. 
+* (UR-2) Web App for any small local business owners who would like to advocate for their businesses.
 * (UR-3) The population density is updated whenever new customers scan a QR code when they enter and leave the business. 
 * (UR-4) The customer user will be presented with recommendations based on the overall assessment of the store’s current status.
-* (UR-5) The business owners will be presented with guidelines enforced by the government
-* (UR-6) Based on individual preferences, customers can sort the businesses based on preferred category (e.g. population density, COVID prevention measures, etc)
+* (UR-5) Users can find a store on map. 
+* (UR-6) Based on individual preferences, customers can sort the businesses based on preferred category. (e.g. population density, COVID prevention measures, etc)
 * (UR-7) The customers will be able to correct information about businesses. 
 * (UR-8) The users will be able to search for businesses based on keywords. 
-* (UR-9) The user can change displays and dashboard widgets via settings.
+* (UR-9) The user can change displays and dashboard widgets via settings. 
 * (UR-10) No user data collection. 
 
 
 ## System Requirements
 * (SR-1) The user will use the app via a PC or mobile browser
-* (SR-2) The rating of a business will be cumulative 
+* (SR-2) The information of a business will be cumulative 
 * (SR-3) COVID prevention measurements, peak hours and population data will be obtained through automated API calls
 * (SR-4) Have automated algorithms to collect and convert user location without storage. 
 * (SR-5) Database service (MySQL)
@@ -36,8 +36,8 @@
 
 # Functional Requirements
 * (FR-1) Requirement: From UR-1 and UR-2, the user can choose to login with their google account. <br>
-* (FR-2) Requirement: From UR-1 the user can provide their location information by text. <br>
-* (FR-3) Requirement: 
+* (FR-2) Requirement: From UR-1, the user can provide their location information by text. <br>
+* (FR-3) Requirement: From UR-8, the user can search for stores with exact keywords. <br>
 * (FR-7) Requirement: From UR-9, the user will be able to sign in using their Google account. <br>
 ** (FR-7-A) Assumption(s): The user will have a preexisting Google account that they have access to. <br>
 * (FR-8) Requirement: From UR-10, the user will be able to complete keyword queries to sort and categorize available businesses, ranked by category and recommendation. <br>
@@ -55,7 +55,7 @@
 * (UC-3) The user can maneuver through the list of recommended businesses in a category. <br> 
 * (UC-4) From FR-4, the user can get the recommendations of businesses similar to what they own/visit regularly, which can be helpful for exploring other possibilities. <br>
 * (UC-5) Users can see stores in the proximity along with a slider bar. <br>
-* (UC-6) The user can sign-in for their account on major browsers using their Google account. <br>
+* (UC-6) The user can sign-in with their account on major browsers using their Google account. <br>
 * (UC-7) From FR-16, the users can email TBD@gmail.com to inquire with any questions and concerns. <br>
 * (UC-8) From UR-8, users will be able to correct information about stores. <br>
 * (UC-9) From UR-9, users will be able to delete stores that they are no longer interested. <br>
@@ -75,3 +75,7 @@
 * (US-11): Provide additional CRUD functionality to stores on multiple tabs. <br>
 * (US-12): Find an API call that returns foot traffic data of selected stores. <br>
 * (US-13): Addresses can be hyperlinked to a map. <br>
+* (US-14): Add store types. <br>
+* (US-15): Stores have their density highlighted in various colors based on recommendations. <br>
+* (US-16): Hide API key from public. <br>
+* (US-17): Implement tests on various components. <br>
