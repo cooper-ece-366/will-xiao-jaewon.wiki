@@ -1,6 +1,8 @@
-
-![Project Dove Structure](https://user-images.githubusercontent.com/55244797/157130332-df513fd1-d128-4b56-95b7-a59ffce68b68.jpg)
-
+# Architecture Diagrams
+## Overall Architecture 
+![Overall design-Page-1](https://user-images.githubusercontent.com/55244797/168497724-aee8d031-aded-428d-9b00-1635615584bd.jpg)
+## UML Use Case Diagram
+![Use case](https://user-images.githubusercontent.com/55244797/168497764-1a167599-b54b-4ecf-a149-2fe507410c2e.jpg)
 
 
 # Business Outcomes
