@@ -31,11 +31,6 @@
 
 
 
-# User Profiles (Role)
-* The customer
-* The system administrator
-
-
 # Functional Requirements
 * (FR-1) Requirement: From UR-1 and UR-2, the user can choose to login with their google account. <br>
 * (FR-2) Requirement: From UR-1, the user can provide their location information by text. <br>
