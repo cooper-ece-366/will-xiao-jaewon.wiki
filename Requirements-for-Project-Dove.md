@@ -1,9 +1,12 @@
 # Architecture Diagrams
 ## Overall Architecture 
-![Overall design-Page-1](https://user-images.githubusercontent.com/55244797/168497724-aee8d031-aded-428d-9b00-1635615584bd.jpg)
+![Overall design-Overall](https://user-images.githubusercontent.com/55244797/168508332-a96ee78a-d98a-4f77-9943-a6d6145b594d.jpg)
 ## UML Use Case Diagram
 ![Use case](https://user-images.githubusercontent.com/55244797/168497764-1a167599-b54b-4ecf-a149-2fe507410c2e.jpg)
-
+## Sequence Diagram
+![Overall design-Sequence](https://user-images.githubusercontent.com/55244797/168508357-47b468ad-50c4-4362-9650-edc9272bc7d5.jpg)
+## Class Hierarchy Diagram
+![Overall design-Class Hierarchy](https://user-images.githubusercontent.com/55244797/168508408-aac7b128-0abf-46c7-85ba-d242494f8c0f.jpg)
 
 # Business Outcomes
 ## User Requirements
