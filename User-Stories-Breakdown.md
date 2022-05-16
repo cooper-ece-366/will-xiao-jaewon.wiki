@@ -35,6 +35,7 @@ Note: The profile tab is removed in the latest version.
 ## US-4
 ### Assigned to: Xiao 
 Build a store information display and connect it to the server to retrieve data.
+
 Details: Coordinated with Will to connect the frontend to the backend server to retrieve data and display the information of a store from a store list in the backend. The stores will be displayed randomly.
 ### Status: Completed
 
@@ -46,11 +47,15 @@ From UC-1, build a functional login page.
 ## US-6a
 ### Assigned to: Will
 Provide an API call that converts the user input full address to longitude and latitude.
+
+Details: Extracts a portion of the json data returned by the google geocoding API and stores it in the geometry column.
 ### Status: Completed
 
 ## US-6b
 ### Assigned to: Will
 From UC-1, build a functional database and relevant functions for stores.
+
+Details: Initially established connections and queried directly via a MySQL connection. Later migrated to JPA. 
 ### Status: Completed
 
 ## US-6c
@@ -70,7 +75,9 @@ Build and implement a page that shows the nearby stores and their info based on 
 
 ## US-8a
 ### Assigned to: Will
-From UC-10, create exact search calls for stores by keywords.
+From UC-10, create exact search calls for stores by keywords. 
+
+Details: Created a custom query method where each keyword is being compared directly via a string comparison to the content of each column.
 ### Status: Completed
 
 ## US-8b
@@ -96,6 +103,8 @@ Implement distance sorting based on latitude and longitude.
 ## US-11a
 ### Assigned to: Will
 Migrate backend search functions to JPA.
+
+Details: Created store as a model and extended the model to a JPA repository with return type as pages.
 ### Status: Completed
 
 ## US-11b
