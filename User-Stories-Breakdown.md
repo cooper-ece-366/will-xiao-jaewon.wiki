@@ -1,27 +1,41 @@
+[<<<< Back to the main wiki page](https://github.com/cooper-ece-366/will-xiao-jaewon/wiki/Requirements-for-Project-Dove)
+
 ## US-0
 ### Assigned to: Xiao 
 Build a basis that has the basic functionalities for future development.
+
+Details: We used exempli-gratia by Prof. Marano as a reference to build the prototype of our app. The simple app contains the working frontend and backend, and it can display the time and hard-coded store information boxes.
 ### Status: Completed
 
 ## US-1
 ### Assigned to: Xiao 
 Add a header and a search bar.
+
+Details: We added a header that has our app logo, app branding, and the navigation tab to our Github repo. A search bar prototype is built, but it is not connected to the backend so it is not working for now.
+Note: the search bar is improved in later sprints
 ### Status: Completed
 
 ## US-2
 ### Assigned to: Xiao 
-From FR-9, build a more friendly frontend greeting page (Home page).
+From FR-9, build a more friendly frontend greeting page (home page).
+
+Details: Added an SVG city illustration as our home page, the houses will be filled with color once they are clicked.
+Credit: [City Illustration by Salzburg](https://codepen.io/lisilinhart/pen/MoqMQq)
 ### Status: Completed
 
 
 ## US-3
 ### Assigned to: Xiao 
 Separate the single-page application into multiple tabs.
+
+Details: We decided to make more tabs in the header to fit more future components that will be added soon. We added Store List, Profile, and Login tabs.
+Note: The profile tab is removed in the latest version.
 ### Status: Completed
 
 ## US-4
 ### Assigned to: Xiao 
 Build a store information display and connect it to the server to retrieve data.
+Details: Coordinated with Will to connect the frontend to the backend server to retrieve data and display the information of a store from a store list in the backend. The stores will be displayed randomly.
 ### Status: Completed
 
 ## US-5
@@ -62,6 +76,9 @@ From UC-10, create exact search calls for stores by keywords.
 ## US-8b
 ### Assigned to: Xiao
 From UC-10, create the front-end search filter.
+
+Details: Use the search bar created before, and implemented a search filter to it. Now the whole list of stores is displayed simultaneously as cards, and the search filter will find the stores that contain the keywords as the input changes and remove the cards with unrelated stores from the screen.
+Note: This feature is removed in later versions since this solution is not scalable.
 ### Status: Completed
 
 ## US-9
@@ -90,7 +107,7 @@ Provide CRUD support on back end.
 ### Assigned to: Will
 Introduce a foot traffic API to obtain the foot traffic data in a given area.
 
-Details: Most foot traffic APIs on the market are charged, and the Google foot traffic API has known bugs and is not fixed yet. Due to this limitation, we have to abandon this idea.
+Details: Most foot traffic APIs on the market are charged, and the Google foot traffic API remains as the highest started request for many years. Due to this limitation, we have to abandon this idea.
 ### Status: Not completed, back to the backlog
 
 ## US-13
@@ -102,19 +119,20 @@ Hyperlink the addresses to an external map.
 ### Assigned to: Xiao
 Add the store type column in the store list to support search by type.
 
-Details: Add the store type as one of the attributes of the store. The users can search for the type of stores they are looking for more efficiently without having a specific store name.
+Details: Add the store type as one of the attributes of the store. The users can search for the type of stores that they are looking for more efficiently without having a specific store name.
 ### Status: Completed
 
 ## US-15
 ### Assigned to: Xiao
 Highlight the density based on their values.
 
-Details: 
+Details: If the density is higher than 0.8, the density display will be red; if the density is less than 0.8 but higher than 0.5, the density display will be yellow; otherwise, the density display will be green.
 ### Status: Completed
 
 ## US-16
 ### Assigned to: Xiao
 Hide the Google API key from the public repository.
 
-Details: 
+Details: Removed the Google API key from our source code for security reasons. Now, the Google API key is documented in a private text file and should be put into the source code manually. 
+Note: In the development stage, we set IP restrictions on the API key and only gave permission to the team members' IPs. After the submission, the IP restrictions will be removed.
 ### Status: Completed
