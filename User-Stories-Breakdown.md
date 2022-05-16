@@ -11,15 +11,15 @@ Details: We used exempli-gratia by Prof. Marano as a reference to build the prot
 ### Assigned to: Xiao 
 Add a header and a search bar.
 
-Details: We added a header that has our app logo, app branding, and the navigation tab to our Github repo. A search bar prototype is built, but it is not connected to the backend so it is not working for now.
-Note: the search bar is improved in later sprints
+Details: We added a header that has our app logo, app branding, and the navigation tab to our Github repo. A search bar prototype is built, but it is not connected to the backend so it is not working for now. <br>
+Note: the search bar is improved in later sprints.
 ### Status: Completed
 
 ## US-2
 ### Assigned to: Xiao 
 From FR-9, build a more friendly frontend greeting page (home page).
 
-Details: Added an SVG city illustration as our home page, the houses will be filled with color once they are clicked.
+Details: Added an SVG city illustration as our home page, the houses will be filled with color once they are clicked. <br>
 Credit: [City Illustration by Salzburg](https://codepen.io/lisilinhart/pen/MoqMQq)
 ### Status: Completed
 
@@ -28,7 +28,7 @@ Credit: [City Illustration by Salzburg](https://codepen.io/lisilinhart/pen/MoqMQ
 ### Assigned to: Xiao 
 Separate the single-page application into multiple tabs.
 
-Details: We decided to make more tabs in the header to fit more future components that will be added soon. We added Store List, Profile, and Login tabs.
+Details: We decided to make more tabs in the header to fit more future components that will be added soon. We added Store List, Profile, and Login tabs. <br>
 Note: The profile tab is removed in the latest version.
 ### Status: Completed
 
@@ -77,7 +77,7 @@ From UC-10, create exact search calls for stores by keywords.
 ### Assigned to: Xiao
 From UC-10, create the front-end search filter.
 
-Details: Use the search bar created before, and implemented a search filter to it. Now the whole list of stores is displayed simultaneously as cards, and the search filter will find the stores that contain the keywords as the input changes and remove the cards with unrelated stores from the screen.
+Details: Use the search bar created before, and implemented a search filter to it. Now the whole list of stores is displayed simultaneously as cards, and the search filter will find the stores that contain the keywords as the input changes and remove the cards with unrelated stores from the screen. <br>
 Note: This feature is removed in later versions since this solution is not scalable.
 ### Status: Completed
 
@@ -133,6 +133,6 @@ Details: If the density is higher than 0.8, the density display will be red; if 
 ### Assigned to: Xiao
 Hide the Google API key from the public repository.
 
-Details: Removed the Google API key from our source code for security reasons. Now, the Google API key is documented in a private text file and should be put into the source code manually. 
+Details: Removed the Google API key from our source code for security reasons. Now, the Google API key is documented in a private text file and should be put into the source code manually. <br>
 Note: In the development stage, we set IP restrictions on the API key and only gave permission to the team members' IPs. After the submission, the IP restrictions will be removed.
 ### Status: Completed
