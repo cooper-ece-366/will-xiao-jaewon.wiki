@@ -62,6 +62,7 @@
 
 
 # User Stories <AGILE BACKLOG> <br>
+For a more detailed User stories breakdown, visit [Project Dove user stories Breakdown](https://github.com/cooper-ece-366/will-xiao-jaewon/wiki/User-Stories-Breakdown)
 * (US-1): UI design: Add a header and search bar. <br>
 * (US-2): From FR-9, build a more friendly front end greeting page. <br>
 * (US-3): From FR-8, implement algorithms for sorting by categories and recommending by general ratings. <br>
